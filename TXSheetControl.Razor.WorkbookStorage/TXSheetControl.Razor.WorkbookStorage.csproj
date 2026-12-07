@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk.Web"><PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup><ItemGroup><PackageReference Include="TXTextControl.TXSheetControl.AspNetCore" Version="2.0.0"/><PackageReference Include="TXTextControl.TXSheetControl.Server" Version="2.0.0"/></ItemGroup></Project>
